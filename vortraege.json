@@ -1,0 +1,335 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "Necessary; analytic; a priori",
+  "video_id": "0L4GBnzDnRM",
+  "dauer_s": 1681,
+  "datei": "vortraege/001-necessary-analytic-a-priori.md",
+  "rohdaten": "rohdaten/001-necessary-analytic-a-priori.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "Russell's Theory of Descriptions 1 - Some Puzzles",
+  "video_id": "wXD3hfQP1DU",
+  "dauer_s": 879,
+  "datei": "vortraege/002-russell-s-theory-of-descriptions-1-some-puzzles.md",
+  "rohdaten": "rohdaten/002-russell-s-theory-of-descriptions-1-some-puzzles.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "Russell's Theory of Descriptions 2 - Frege & Meinong",
+  "video_id": "tdakVNsFzPE",
+  "dauer_s": 1649,
+  "datei": "vortraege/003-russell-s-theory-of-descriptions-2-frege-meinong.md",
+  "rohdaten": "rohdaten/003-russell-s-theory-of-descriptions-2-frege-meinong.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "Russell's Theory of Descriptions 3",
+  "video_id": "qQ7xz0MHBxA",
+  "dauer_s": 1719,
+  "datei": "vortraege/004-russell-s-theory-of-descriptions-3.md",
+  "rohdaten": "rohdaten/004-russell-s-theory-of-descriptions-3.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "What is meaning？ - Verificationism",
+  "video_id": "u9h8z_n8Qrk",
+  "dauer_s": 2713,
+  "datei": "vortraege/005-what-is-meaning-verificationism.md",
+  "rohdaten": "rohdaten/005-what-is-meaning-verificationism.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "Kripke's Meaning Skepticism 1",
+  "video_id": "vzF-zf4F5yM",
+  "dauer_s": 1667,
+  "datei": "vortraege/006-kripke-s-meaning-skepticism-1.md",
+  "rohdaten": "rohdaten/006-kripke-s-meaning-skepticism-1.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "Kripke's Meaning Skepticism 2 - The Skeptical Solution",
+  "video_id": "wdAu_JR_mO8",
+  "dauer_s": 1930,
+  "datei": "vortraege/007-kripke-s-meaning-skepticism-2-the-skeptical-solution.md",
+  "rohdaten": "rohdaten/007-kripke-s-meaning-skepticism-2-the-skeptical-solution.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "Kripke's Meaning Skepticism 3 - A Straight Solution",
+  "video_id": "pws90aiKr80",
+  "dauer_s": 2099,
+  "datei": "vortraege/008-kripke-s-meaning-skepticism-3-a-straight-solution.md",
+  "rohdaten": "rohdaten/008-kripke-s-meaning-skepticism-3-a-straight-solution.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "Conditionals： the material conditional",
+  "video_id": "r0d0RBsyi0c",
+  "dauer_s": 2841,
+  "datei": "vortraege/009-conditionals-the-material-conditional.md",
+  "rohdaten": "rohdaten/009-conditionals-the-material-conditional.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "Metaphor",
+  "video_id": "IZPYN5gaM5s",
+  "dauer_s": 3197,
+  "datei": "vortraege/010-metaphor.md",
+  "rohdaten": "rohdaten/010-metaphor.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "Lewis' Triviality Proof",
+  "video_id": "bhg2LUEhD5M",
+  "dauer_s": 1046,
+  "datei": "vortraege/011-lewis-triviality-proof.md",
+  "rohdaten": "rohdaten/011-lewis-triviality-proof.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "The modal scope fallacy",
+  "video_id": "xL10VLLgvGQ",
+  "dauer_s": 1091,
+  "datei": "vortraege/012-the-modal-scope-fallacy.md",
+  "rohdaten": "rohdaten/012-the-modal-scope-fallacy.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "Quine's objections to modal logic 1 - historical background",
+  "video_id": "noPHnSP8Cvc",
+  "dauer_s": 791,
+  "datei": "vortraege/013-quine-s-objections-to-modal-logic-1-historical-background.md",
+  "rohdaten": "rohdaten/013-quine-s-objections-to-modal-logic-1-historical-background.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "Quine's objections to modal logic 2 - use and mention",
+  "video_id": "oQ9kuqblgq0",
+  "dauer_s": 993,
+  "datei": "vortraege/014-quine-s-objections-to-modal-logic-2-use-and-mention.md",
+  "rohdaten": "rohdaten/014-quine-s-objections-to-modal-logic-2-use-and-mention.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "Quine's objections to modal logic 3 - extensionality and intensionality",
+  "video_id": "8MwvxdocPVg",
+  "dauer_s": 1201,
+  "datei": "vortraege/015-quine-s-objections-to-modal-logic-3-extensionality-and-inten.md",
+  "rohdaten": "rohdaten/015-quine-s-objections-to-modal-logic-3-extensionality-and-inten.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "Quine's objections to modal logic 4 - referential opacity",
+  "video_id": "XLWjJVvQjZ8",
+  "dauer_s": 766,
+  "datei": "vortraege/016-quine-s-objections-to-modal-logic-4-referential-opacity.md",
+  "rohdaten": "rohdaten/016-quine-s-objections-to-modal-logic-4-referential-opacity.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "Curry's Paradox",
+  "video_id": "B172ZYOyK4g",
+  "dauer_s": 529,
+  "datei": "vortraege/017-curry-s-paradox.md",
+  "rohdaten": "rohdaten/017-curry-s-paradox.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "Referential Pluralism",
+  "video_id": "JJ--a7P0FpQ",
+  "dauer_s": 2469,
+  "datei": "vortraege/018-referential-pluralism.md",
+  "rohdaten": "rohdaten/018-referential-pluralism.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "Relativism and Truth",
+  "video_id": "5YOiOZm3KQY",
+  "dauer_s": 1675,
+  "datei": "vortraege/019-relativism-and-truth.md",
+  "rohdaten": "rohdaten/019-relativism-and-truth.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "The Limits of Logic",
+  "video_id": "3eU2VU0sKgo",
+  "dauer_s": 1271,
+  "datei": "vortraege/020-the-limits-of-logic.md",
+  "rohdaten": "rohdaten/020-the-limits-of-logic.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "Putnam's Argument Against Skepticism",
+  "video_id": "mRnWWP5VGoU",
+  "dauer_s": 2485,
+  "datei": "vortraege/021-putnam-s-argument-against-skepticism.md",
+  "rohdaten": "rohdaten/021-putnam-s-argument-against-skepticism.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "Indeterminacy of Meaning",
+  "video_id": "W6Q19GwfGU0",
+  "dauer_s": 2557,
+  "datei": "vortraege/022-indeterminacy-of-meaning.md",
+  "rohdaten": "rohdaten/022-indeterminacy-of-meaning.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "The Knowability Paradox",
+  "video_id": "6NUgwXoKN1E",
+  "dauer_s": 1637,
+  "datei": "vortraege/023-the-knowability-paradox.md",
+  "rohdaten": "rohdaten/023-the-knowability-paradox.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "The Correspondence Theory of Truth",
+  "video_id": "CXKHqeKI0K4",
+  "dauer_s": 2788,
+  "datei": "vortraege/024-the-correspondence-theory-of-truth.md",
+  "rohdaten": "rohdaten/024-the-correspondence-theory-of-truth.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "The Coherence Theory of Truth",
+  "video_id": "kPr_e493Uqc",
+  "dauer_s": 3120,
+  "datei": "vortraege/025-the-coherence-theory-of-truth.md",
+  "rohdaten": "rohdaten/025-the-coherence-theory-of-truth.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "Are Most Counterfactuals False？",
+  "video_id": "KPLRqics2Qg",
+  "dauer_s": 2825,
+  "datei": "vortraege/026-are-most-counterfactuals-false.md",
+  "rohdaten": "rohdaten/026-are-most-counterfactuals-false.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "Pragmatist Theories of Truth",
+  "video_id": "uD3uRfDj_o4",
+  "dauer_s": 3102,
+  "datei": "vortraege/027-pragmatist-theories-of-truth.md",
+  "rohdaten": "rohdaten/027-pragmatist-theories-of-truth.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "The Law of Identity",
+  "video_id": "BYylsQY9F90",
+  "dauer_s": 2850,
+  "datei": "vortraege/028-the-law-of-identity.md",
+  "rohdaten": "rohdaten/028-the-law-of-identity.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "There Is No Such Thing As Truth",
+  "video_id": "2HN05QZ7eXE",
+  "dauer_s": 1422,
+  "datei": "vortraege/029-there-is-no-such-thing-as-truth.md",
+  "rohdaten": "rohdaten/029-there-is-no-such-thing-as-truth.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "Tarski's Semantic Theory of Truth",
+  "video_id": "1_q2gysQtq0",
+  "dauer_s": 2597,
+  "datei": "vortraege/030-tarski-s-semantic-theory-of-truth.md",
+  "rohdaten": "rohdaten/030-tarski-s-semantic-theory-of-truth.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "Are There Nonexistent Objects？",
+  "video_id": "nd3gBPwx7VE",
+  "dauer_s": 4037,
+  "datei": "vortraege/031-are-there-nonexistent-objects.md",
+  "rohdaten": "rohdaten/031-are-there-nonexistent-objects.json",
+  "sammeldatei": "lesen/031-037.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "The Analytic⧸Synthetic Distinction： Quine's Critique",
+  "video_id": "MB1MHWw_E5M",
+  "dauer_s": 2966,
+  "datei": "vortraege/032-the-analyticsynthetic-distinction-quine-s-critique.md",
+  "rohdaten": "rohdaten/032-the-analyticsynthetic-distinction-quine-s-critique.json",
+  "sammeldatei": "lesen/031-037.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "The Private Language Argument",
+  "video_id": "3IuWJScV-RA",
+  "dauer_s": 2917,
+  "datei": "vortraege/033-the-private-language-argument.md",
+  "rohdaten": "rohdaten/033-the-private-language-argument.json",
+  "sammeldatei": "lesen/031-037.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "Putnam's Twin Earth Argument",
+  "video_id": "tnpGTKCh2Sg",
+  "dauer_s": 2133,
+  "datei": "vortraege/034-putnam-s-twin-earth-argument.md",
+  "rohdaten": "rohdaten/034-putnam-s-twin-earth-argument.json",
+  "sammeldatei": "lesen/031-037.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "Counterpossibles",
+  "video_id": "aoLuiMEa8Ts",
+  "dauer_s": 3032,
+  "datei": "vortraege/035-counterpossibles.md",
+  "rohdaten": "rohdaten/035-counterpossibles.json",
+  "sammeldatei": "lesen/031-037.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "There are still true contradictions",
+  "video_id": "IwRNAJI7z7s",
+  "dauer_s": 1189,
+  "datei": "vortraege/036-there-are-still-true-contradictions.md",
+  "rohdaten": "rohdaten/036-there-are-still-true-contradictions.json",
+  "sammeldatei": "lesen/031-037.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "Coercive Theories of Meaning",
+  "video_id": "jisM65iI69E",
+  "dauer_s": 2325,
+  "datei": "vortraege/037-coercive-theories-of-meaning.md",
+  "rohdaten": "rohdaten/037-coercive-theories-of-meaning.json",
+  "sammeldatei": "lesen/031-037.md"
+ }
+]
